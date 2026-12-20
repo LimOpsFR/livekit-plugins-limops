@@ -108,7 +108,7 @@ class RealtimeModel(openai.realtime.RealtimeModel):
             from livekit.plugins import limops
 
             session = AgentSession(
-                llm=limops.realtime.RealtimeModel(voice="marin", language="en"),
+                llm=limops.realtime.RealtimeModel(voice="limops", language="en"),
             )
             ```
         """

@@ -22,7 +22,7 @@ LiveKit Agents 1.8.13 to 1.9. The plugin is maintained by LimOps.
 from livekit.agents import Agent, AgentSession
 from livekit.plugins import limops
 
-session = AgentSession(llm=limops.realtime.RealtimeModel(voice="marin", language="en"))
+session = AgentSession(llm=limops.realtime.RealtimeModel(voice="limops", language="en"))
 
 await session.start(agent=Agent(instructions="You are a helpful assistant."), room=ctx.room)
 await session.say("Hello, how can I help you?")
