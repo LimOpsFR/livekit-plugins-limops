@@ -1,7 +1,7 @@
 # LimOps plugin for LiveKit Agents
 
-Use the [LimOps](https://limops.net) Realtime API as the realtime (speech-to-speech) model of a
-LiveKit Agents session. LimOps detects turns, transcribes the user, runs the model and speaks the
+Use the [LimOps Realtime API](https://www.limops.net/api/docs/realtime) as the realtime (speech-to-speech)
+model of a LiveKit Agents session. LimOps detects turns, transcribes the user, runs the model and speaks the
 reply, in 15 languages.
 
 ## Installation
@@ -12,7 +12,11 @@ pip install livekit-plugins-limops
 
 ## Pre-requisites
 
-A LimOps API key with the `voiceai:realtime` scope, set as `LIMOPS_API_KEY`.
+1. [Create a LimOps account](https://www.limops.net/inscription).
+2. [Create an API key](https://www.limops.net/settings/api-tokens) with the `voiceai:realtime` scope, which isn't granted by default.
+3. Set it as `LIMOPS_API_KEY` in your environment.
+
+The voices, languages and events are in the [API documentation](https://www.limops.net/api/docs/realtime).
 
 LiveKit Agents 1.8.13 to 1.9. The plugin is maintained by LimOps.
 
